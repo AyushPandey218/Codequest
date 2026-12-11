@@ -8,6 +8,7 @@
   <img alt="Firebase" src="https://img.shields.io/badge/Firebase-Auth_%2B_Firestore-ffc861?style=for-the-badge&logo=firebase&logoColor=white&labelColor=0b0a18">
   <img alt="Monaco" src="https://img.shields.io/badge/editor-Monaco-7ee0b0?style=for-the-badge&labelColor=0b0a18">
   <img alt="Licence" src="https://img.shields.io/badge/licence-all_rights_reserved-ff8a8a?style=for-the-badge&labelColor=0b0a18">
+  <img alt="Copyright registered, Government of India" src="https://img.shields.io/badge/copyright-registered_%C2%B7_Govt_of_India-e8c468?style=for-the-badge&labelColor=0b0a18">
 </p>
 
 <p align="center">
@@ -173,5 +174,7 @@ Editor by [Monaco](https://microsoft.github.io/monaco-editor/) · Python in the 
 ## 📄 Licence
 
 All rights reserved © 2026 Ayush Pandey. The code is public to read, but not licensed for reuse.
+
+CodeQuest is registered with the Copyright Office, Government of India, under the Copyright Act, 1957: certificate no. **SW-2026025093** (application SW-16188/2026-CO, registered 11 December 2026).
 
 <p align="center"><sub>CodeQuest · BUILD. SHIP. COMPETE. · built by <a href="https://github.com/AyushPandey218">Ayush Pandey</a></sub></p>
